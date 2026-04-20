@@ -1,9 +1,8 @@
 /*
- * VidSummit Creator Dashboard — Redesign
- * Philosophy: Clean, minimal, professional — Anthropic/Linear-inspired
- * Colors: Pure white bg, near-black text, subtle gray borders, red accent
- * Typography: Inter (clean, professional)
- * Layout: Simple centered grid, no clutter
+ * VidSummit Creator Dashboard — Elegant White Redesign
+ * Philosophy: Premium, editorial, Anthropic/Linear-inspired
+ * Colors: Pure white bg, near-black text, subtle grays, red accent
+ * Typography: Inter — clean, professional, varied weights
  */
 
 @import "tailwindcss";
@@ -54,18 +53,18 @@
   --radius: 0.5rem;
   --primary: oklch(0.45 0.22 25);
   --primary-foreground: oklch(0.98 0 0);
-  --background: oklch(0.99 0 0);
-  --foreground: oklch(0.13 0.005 240);
-  --card: oklch(0.99 0 0);
-  --card-foreground: oklch(0.13 0.005 240);
-  --popover: oklch(0.99 0 0);
-  --popover-foreground: oklch(0.13 0.005 240);
+  --background: oklch(0.97 0 0);
+  --foreground: oklch(0.1 0.005 240);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.1 0.005 240);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.1 0.005 240);
   --secondary: oklch(0.96 0.002 240);
   --secondary-foreground: oklch(0.4 0.005 240);
   --muted: oklch(0.96 0.002 240);
   --muted-foreground: oklch(0.55 0.01 240);
   --accent: oklch(0.96 0.002 240);
-  --accent-foreground: oklch(0.13 0.005 240);
+  --accent-foreground: oklch(0.1 0.005 240);
   --destructive: oklch(0.45 0.22 25);
   --destructive-foreground: oklch(0.98 0 0);
   --border: oklch(0.91 0.003 240);
@@ -76,17 +75,17 @@
   --chart-3: oklch(0.7 0.1 25);
   --chart-4: oklch(0.35 0.22 25);
   --chart-5: oklch(0.25 0.15 25);
-  --sidebar: oklch(0.99 0 0);
-  --sidebar-foreground: oklch(0.13 0.005 240);
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.1 0.005 240);
   --sidebar-primary: oklch(0.45 0.22 25);
   --sidebar-primary-foreground: oklch(0.98 0 0);
   --sidebar-accent: oklch(0.96 0.002 240);
-  --sidebar-accent-foreground: oklch(0.13 0.005 240);
+  --sidebar-accent-foreground: oklch(0.1 0.005 240);
   --sidebar-border: oklch(0.91 0.003 240);
   --sidebar-ring: oklch(0.45 0.22 25);
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
 
 @layer base {
   * {
@@ -99,10 +98,8 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
-  button:not(:disabled),
-  [role="button"]:not([aria-disabled="true"]),
   a[href] {
-    @apply cursor-pointer;
+    cursor: pointer;
   }
 }
 
@@ -113,7 +110,7 @@
     margin-right: auto;
     padding-left: 1.5rem;
     padding-right: 1.5rem;
-    max-width: 1280px;
+    max-width: 1320px;
   }
   .flex {
     min-height: 0;
@@ -122,17 +119,16 @@
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(8px); }
+  from { opacity: 0; transform: translateY(10px); }
   to   { opacity: 1; transform: translateY(0); }
 }
 
 .creator-card {
-  animation: fadeIn 0.25s ease forwards;
+  animation: fadeIn 0.3s ease forwards;
   opacity: 0;
 }
 
-/* Thin scrollbar */
 ::-webkit-scrollbar { width: 5px; }
-::-webkit-scrollbar-track { background: #fafafa; }
+::-webkit-scrollbar-track { background: #f7f7f7; }
 ::-webkit-scrollbar-thumb { background: #ddd; border-radius: 3px; }
 ::-webkit-scrollbar-thumb:hover { background: #bbb; }
