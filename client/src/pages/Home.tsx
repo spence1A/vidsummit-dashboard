@@ -29,6 +29,7 @@ function formatNumber(n: number): string {
 
 function formatNumberFull(n: number): string {
   if (!n || n === 0) return "—";
+  if (n >= 1_000_000_000_000) return (n / 1_000_000_000_000).toFixed(2) + "T";
   if (n >= 1_000_000_000) return (n / 1_000_000_000).toFixed(2) + "B";
   if (n >= 1_000_000) return (n / 1_000_000).toFixed(1) + "M";
   if (n >= 1_000) return (n / 1_000).toFixed(1) + "K";
@@ -328,15 +329,15 @@ export default function Home() {
                 {formatNumberFull(totalSubs)}
               </div>
               <div style={{
-                fontSize: "11px",
+                  fontSize: "11px",
                 fontWeight: 600,
                 color: "#aaa",
                 textTransform: "uppercase",
                 letterSpacing: "0.1em",
                 marginTop: "8px",
               }}>
-                Total Subscribers
-              </div>
+              YouTube Subscribers
+            </div>
             </div>
             <div style={{ width: "1px", background: "#e8e8e8", alignSelf: "stretch" }} />
             <div style={{ padding: "20px 48px" }}>
@@ -357,7 +358,7 @@ export default function Home() {
                 letterSpacing: "0.1em",
                 marginTop: "8px",
               }}>
-                Total Views
+              YouTube Views
               </div>
             </div>
           </div>
